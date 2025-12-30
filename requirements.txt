@@ -1,0 +1,6 @@
+numpy>=1.21.0
+pycuda>=2022.1
+hashlib
+argparse
+tqdm>=4.62.0
+pycryptodome>=3.15.0
